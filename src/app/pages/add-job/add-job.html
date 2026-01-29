@@ -1,0 +1,14 @@
+<h2>Add New Job</h2>
+<form [formGroup]="jobForm" (ngSubmit)="onSubmit()" class="form-container">
+    <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Job Title</mat-label>
+        <input matInput formControlName="title" placeholder="e.g. Frontend Developer">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Company</mat-label>
+        <input matInput formControlName="company" placeholder="e.g. Google">
+    </mat-form-field>
+
+    
+</form>
